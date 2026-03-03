@@ -2,6 +2,10 @@
 
 **[🚀 View Live Demo Here](https://txu00513-hsu.github.io/0303hw1/)**
 
+<p align="center">
+  <img src="./screenshot.png" alt="Homepage Screenshot" width="800">
+</p>
+
 This project is a single-page personal website featuring a modern, highly aesthetic dark-mode design. You can view the page by opening `index.html` in your web browser.
 
 ## Features
